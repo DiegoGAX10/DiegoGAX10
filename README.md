@@ -32,7 +32,7 @@ Currently interested in opportunities related to:
 
 ### Languages
 
-Python • Java • JavaScript • SQL • C#
+Python • JavaScript • SQL 
 
 ### AI & Data Science
 
