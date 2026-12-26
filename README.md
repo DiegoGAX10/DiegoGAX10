@@ -1,123 +1,87 @@
-# 👋 Hi, I'm Diego Antelmo Gallegos
+# Hi, I'm Diego Antelmo Gallegos
 
-Computer Systems Engineering graduate specialized in Data Science from Instituto Tecnológico de Zacatepec.
+**Data Analyst | Full-Stack Software Engineer | IT Systems Analyst**  
+U.S. Citizen · Denver Metropolitan Area (Brighton, CO) · Open to U.S.-Remote & Denver Metro
 
-I build applications, cloud-native systems, and real-time software solutions that transform data into actionable insights.
+[LinkedIn](https://linkedin.com/in/diegogax10) • [PosOS Live Demo](https://posos.store) • [Email](mailto:diego.gallegos@ieee.org)
 
- National Hackathon Champion
- AWS & Cloud Computing Enthusiast
- Artificial Intelligence & NLP Researcher
- Mobile Application Developer
- Morelos, Mexico
+B.S. in Computer Systems Engineering (Data Science Specialization, Dec 2026) from Instituto Tecnológico de Zacatepec (TecNM), with a Technical Degree in Information Technology (with Honors) from UAEM. I build reliable cloud systems and turn raw operational and survey data into actionable insights.
 
 ---
 
-##  About Me
+## About Me
 
-* Developing intelligent systems using Machine Learning and Natural Language Processing.
-* Building scalable cloud infrastructure with AWS and Docker.
-* Creating mobile applications with React Native and Expo.
-* Passionate about solving real-world problems through technology and innovation.
+* Building Python and SQL pipelines for data cleaning, forecasting, and automated Excel reporting.
+* Architecting serverless SaaS platforms and APIs on AWS (`Lambda`, `API Gateway`, `DynamoDB`, `CloudWatch`, `EC2`).
+* Developing multilingual NLP pipelines and mobile/tablet apps with React Native and Expo.
+* Experienced in retail pricing/UPC database quality control (Linux CLI), structured networks, and production support.
 
-Currently interested in opportunities related to:
-
-* Machine Learning Engineering
-* Data Science
-* Cloud & DevOps Engineering
-* Software Development
+**Currently open to full-time opportunities in:**  
+Data Analytics • Business / Market Intelligence • Full-Stack Development • Cloud / IT Systems Analysis
 
 ---
 
-##  Technical Skills
+## Technical Skills
 
-### Languages
+**Analytics & Data Science**  
+SQL • Python • Pandas • Polars • Excel • Tableau • Data Cleaning • Scikit-Learn • NLP • TensorFlow • Predictive Modeling
 
-Python • JavaScript • SQL 
+**Databases & Cloud**  
+PostgreSQL • MySQL • DynamoDB • Supabase • AWS (Lambda, API Gateway, CloudWatch, EC2, IAM) • Docker • Linux (CLI/Bash) • GitHub Actions
 
-### AI & Data Science
-
-Scikit-Learn • NLP • spaCy • TensorFlow • Data Analysis • Predictive Modeling
-
-### Cloud & DevOps
-
-AWS EC2 • Docker • Linux • SSH • GitHub Actions
-
-### Mobile & Web
-
-React Native • Expo • Flask • REST APIs
-
-### Databases
-
-MySQL • PostgreSQL
+**Development & APIs**  
+JavaScript • React Native • Expo • Node.js • FastAPI • Flask • REST APIs
 
 ---
 
-##  Featured Projects
+## Certifications
 
-### Biodiversity OS — CONABIO (2025)
-
-🥇 National Winner — HackatecTecNM
-
-* Designed a Unix-based operating system for field devices.
-* Simulated hardware environments using AWS EC2.
-* Implemented secure communication through SSH tunnels.
-* Built centralized cloud infrastructure for remote monitoring.
+* **SQL for Data Science** — University of California, Davis (Feb 2026) · Credential ID: `77BMIKO3U6QY`
 
 ---
 
-### Emotion Classification using NLP (2025)
+## Featured Projects
 
-Research project focused on multiclass emotion detection in English text.
+### PosOS — Cloud POS, KDS & Sales Analytics SaaS (2025 – Present)
+Live platform: [posos.store](https://posos.store)
 
-* Applied Plutchik’s Emotion Model.
-* Combined TF-IDF and spaCy embeddings.
-* Achieved 94% accuracy and 0.91 macro F1-score.
-* Developed an end-to-end machine learning pipeline.
+* Built Python and SQL pipelines for data cleaning, sales tracking, and weekly inventory forecasting across active business clients, migrating POS data into automated Excel tables for reporting.
+* Architected a cloud-based Point of Sale and Kitchen Display System (`React Native`, `Expo`, `AWS Lambda`, `API Gateway`, `DynamoDB`) capturing real-time transaction and order-routing data.
+* Monitor AWS CloudWatch logs and resolve live API/database incidents remotely.
 
----
+### Multilingual Emotion Classification using NLP — TecNM CENIDET (2025)
+Research internship applying Plutchik's Wheel of Emotions beyond basic polarity sentiment analysis.
 
-### Forecasting Platform — Hack Monterrey (2025)
+* Built a multilingual (English/Spanish) NLP classification pipeline in Python using ELMo contextual embeddings.
+* Cleaned and preprocessed 16,000 survey responses with cross-validation, achieving **91–95% per-class precision** and **96% overall accuracy**.
+* *(Si mantienes el repo aparte en inglés con TF-IDF + spaCy, agrega aquí: Separate English-only TF-IDF + spaCy benchmark achieved 94% accuracy and 0.91 macro F1-score.)*
 
-AI-powered forecasting system deployed in the cloud.
+### EcoEnlace (Biodiversity OS) — CONABIO / CMIE (2025)
+2nd Place — HackaTec National Stage (InnovaTecNM 2025)
 
-* Developed an RNN model with 0.98 accuracy.
-* Built a Flask API for real-time predictions.
-* Deployed services on AWS EC2 using Docker containers.
+* Engineered an edge-computing hardware/software ecosystem (Unix-based field nodes on Raspberry Pi 5) to reduce biodiversity data transfer latency in low-connectivity protected natural areas.
+* Built telemetry/file ingestion services (`Go`, `FastAPI`), a React Native mobile app, secure SSH tunnels, and cloud synchronization on `AWS EC2`.
 
----
+### Forecasting Platform — HackMTY 2025
+Cloud-deployed forecasting prototype built during a 36-hour hackathon.
+
+* Developed an RNN forecasting model (`0.98 accuracy` — *verifica si era accuracy o $R^2$ antes de publicar*).
+* Exposed real-time predictions via a Flask API containerized with Docker and deployed on `AWS EC2`.
 
 ### Vortex Project — Volvo México (2024)
+1st Place — National Hackathon (TecNM)
 
-🥇 National Winner — HackatecTecNM
-
-* Developed a 3D visualization platform for engineering workflows.
-* Improved planning efficiency through spatial interaction systems.
-* Created matrix-based data processing tools.
-
----
+* Engineered a Python matrix compression workflow reducing 3D STL models from **4.68 MB to 541 KB (88% reduction)** for mobile Augmented Reality deployment.
+* Led multi-role industrial training platform architecture using Python, MongoDB, and Unity.
 
 ### MOVIMX (2024)
+Regional Winner — HackatecTecNM
 
-🥇 Regional Winner — HackatecTecNM
-
-* Developed a mobile platform for real-time transportation tracking.
-* Focused on accessibility and live data visualization.
+* Developed a mobile platform for real-time transportation tracking focused on accessibility and live data visualization.
 
 ---
 
-##  Education
+## Education
 
-### Instituto Tecnológico de Zacatepec
-
-Bachelor of Science in Computer Systems Engineering
-Data Science Specialization
-2021 – 2026
-
-### Universidad Autónoma del Estado de Morelos
-
-Technical Degree in Informatics
-2017 – 2020
-
----
-
-> Building meaningful technology that bridges innovation and human understanding.
+* **Instituto Tecnológico de Zacatepec (TecNM)** — B.S. in Computer Systems Engineering, Data Science Specialization (`Aug 2021 – Dec 2026`)
+* **Universidad Autónoma del Estado de Morelos (UAEM)** — Technical Degree in Information Technology, With Honors (`Aug 2017 – Jun 2020`)
